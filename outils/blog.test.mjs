@@ -107,5 +107,6 @@ test("chaque article a ses boutons de partage, en haut et à la fin", () => {
   assert.match(page, /data-titre="L&#x27;été &amp; &quot;B&quot;"/);
   assert.match(page, /data-action="instagram"/);
   assert.match(page, /data-action="copier"/);
+  assert.match(page, /js\/partage\.js/);
   assert.doesNotMatch(pageListe(modele, articles), /data-partage/);
 });
